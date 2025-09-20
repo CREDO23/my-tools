@@ -1,0 +1,17 @@
+**/node_modules
+**/dist
+**/build
+**/coverage
+**/logs
+**/temp
+**/cache
+**/backup
+**/temp
+**/cache
+**/.next
+**/.nuxt
+**/.output
+**/.idea
+**/.DS_Store
+**/.env
+**/.env.local
